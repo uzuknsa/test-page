@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #f4f6f8;
+      color: #1f2933;
+    }
+    main {
+      max-width: 32rem;
+      padding: 2rem;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    h1 { margin-top: 0; }
+    #loaded-at { color: #52606d; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>It works</h1>
+    <p>This is a test page hosted on GitHub Pages.</p>
+    <p id="loaded-at"></p>
+  </main>
+  <script>
+    document.getElementById("loaded-at").textContent =
+      "Page loaded: " + new Date().toLocaleString();
+  </script>
+</body>
+</html>
